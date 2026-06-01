@@ -1,0 +1,64 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Story.Model", "Story.Model\Story.Model.csproj", "{67188FDF-E976-4DE2-A68C-9FF27D3B5C47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Story.Engine", "Story.Engine\Story.Engine.csproj", "{7EB69BD4-F293-415F-94A6-958477D7F47F}"
+	ProjectSection(ProjectDependencies) = postProject
+		{67188FDF-E976-4DE2-A68C-9FF27D3B5C47} = {67188FDF-E976-4DE2-A68C-9FF27D3B5C47}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Story.Persistence", "Story.Persistence\Story.Persistence.csproj", "{7F7763AB-6E4B-4C2A-99E3-BA228D41A688}"
+	ProjectSection(ProjectDependencies) = postProject
+		{67188FDF-E976-4DE2-A68C-9FF27D3B5C47} = {67188FDF-E976-4DE2-A68C-9FF27D3B5C47}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Story.Reader.WinForms", "Story.Reader.WinForms\Story.Reader.WinForms.csproj", "{EF6C4131-10E3-4026-AAB2-02AF32749DFE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{67188FDF-E976-4DE2-A68C-9FF27D3B5C47} = {67188FDF-E976-4DE2-A68C-9FF27D3B5C47}
+		{7EB69BD4-F293-415F-94A6-958477D7F47F} = {7EB69BD4-F293-415F-94A6-958477D7F47F}
+		{7F7763AB-6E4B-4C2A-99E3-BA228D41A688} = {7F7763AB-6E4B-4C2A-99E3-BA228D41A688}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Story.Editor.WinForms", "Story.Editor.WinForms\Story.Editor.WinForms.csproj", "{5A6D2C63-3C93-4401-8DCA-573ACCCD5A66}"
+	ProjectSection(ProjectDependencies) = postProject
+		{67188FDF-E976-4DE2-A68C-9FF27D3B5C47} = {67188FDF-E976-4DE2-A68C-9FF27D3B5C47}
+		{7F7763AB-6E4B-4C2A-99E3-BA228D41A688} = {7F7763AB-6E4B-4C2A-99E3-BA228D41A688}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{67188FDF-E976-4DE2-A68C-9FF27D3B5C47}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{67188FDF-E976-4DE2-A68C-9FF27D3B5C47}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{67188FDF-E976-4DE2-A68C-9FF27D3B5C47}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{67188FDF-E976-4DE2-A68C-9FF27D3B5C47}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7EB69BD4-F293-415F-94A6-958477D7F47F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EB69BD4-F293-415F-94A6-958477D7F47F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EB69BD4-F293-415F-94A6-958477D7F47F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EB69BD4-F293-415F-94A6-958477D7F47F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7F7763AB-6E4B-4C2A-99E3-BA228D41A688}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F7763AB-6E4B-4C2A-99E3-BA228D41A688}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F7763AB-6E4B-4C2A-99E3-BA228D41A688}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F7763AB-6E4B-4C2A-99E3-BA228D41A688}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF6C4131-10E3-4026-AAB2-02AF32749DFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF6C4131-10E3-4026-AAB2-02AF32749DFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF6C4131-10E3-4026-AAB2-02AF32749DFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF6C4131-10E3-4026-AAB2-02AF32749DFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A6D2C63-3C93-4401-8DCA-573ACCCD5A66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A6D2C63-3C93-4401-8DCA-573ACCCD5A66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A6D2C63-3C93-4401-8DCA-573ACCCD5A66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A6D2C63-3C93-4401-8DCA-573ACCCD5A66}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C881C67E-54A3-4589-B902-6095932E5D9A}
+	EndGlobalSection
+EndGlobal
